@@ -1,0 +1,11 @@
+node_modules/
+dist/
+
+# macOS metadata
+._*
+
+# OS files
+.DS_Store
+
+# VS Code
+.vscode/
