@@ -78,7 +78,7 @@ function CreateUserForm({ setUserWasCreated }: CreateUserFormProps) {
         )}
         <button type="submit" style={formButton} disabled={!isFormValid}>
           Create User
-        </button>{" "}
+        </button>
       </form>
     </div>
   );
